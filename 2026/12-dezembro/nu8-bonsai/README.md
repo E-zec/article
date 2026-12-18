@@ -4,6 +4,8 @@
 
 *Zcash Brasil. Informações conferidas em 18 de dezembro de 2026.*
 
+[Ler também no HackMD](https://hackmd.io/@DCbiopgUTtOLv3p3L45plQ/SJmGFbQZmx)
+
 O NU8 foi ativado na rede principal da Zcash em 17 de dezembro de 2026, no bloco 3.685.000. Ele criou um novo tipo de endereço, o **Bonsai**, feito para resistir a computadores quânticos.
 
 Os nomes da Zcash formam um jardim: **Sapling** é a muda, **Orchard** é o pomar, **Ironwood** é a árvore de madeira dura e **Bonsai** é a árvore no vaso, à vista de todos. Migrar é transplantar: você tira o seu ZEC de um solo antigo e o leva para outro mais preparado para o futuro.
