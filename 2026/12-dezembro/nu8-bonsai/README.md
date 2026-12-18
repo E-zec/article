@@ -67,7 +67,7 @@ Cerca de 70,8% de todo o ZEC está em endereços transparentes. Quando você gas
 | **Zkool** | Sim | Sim¹ | Sim¹ |
 | **Zucchini** | Sim, 0.5.9 | Sim | Provável |
 | **Zingo!** | Parcial, 3.1.1 | Não, só envia para Bonsai | Não |
-| **ZODL** | Em andamento² | Em breve | Em breve |
+| **ZODL** | Sim, 3.23² | Sim | Sim |
 | **Nozy** | Sim, beta | Não confirmado | Não confirmado |
 | **Ledger, Trezor, Keystone** | Sem suporte a Bonsai | Não | Não |
 
