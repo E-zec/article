@@ -1,4 +1,4 @@
-# NU8 e Bonsai: hora de transplantar o seu ZEC
+# NU8 e Bonsai: guia de migração para quem tem ZEC
 
 ![Bonsai florido com moedas de ZEC à vista, ao lado de um Ironwood com moedas guardadas nas raízes](imagens/01-capa.jpg)
 
