@@ -1,14 +1,12 @@
 # NU8 e Bonsai: guia de migração para quem tem ZEC
 
-![Bonsai florido com moedas de ZEC à vista, ao lado de um Ironwood com moedas guardadas nas raízes](imagens/01-capa.jpg)
+![Bonsai florido em um vaso, com moedas de ZEC à vista, ao lado de uma árvore Ironwood com moedas guardadas nas raízes](imagens/01-capa.jpg)
 
 *Zcash Brasil. Informações conferidas em 18 de dezembro de 2026.*
 
 [Ler também no HackMD](https://hackmd.io/@DCbiopgUTtOLv3p3L45plQ/SJmGFbQZmx)
 
 O NU8 foi ativado na rede principal da Zcash em 17 de dezembro de 2026, no bloco 3.685.000. Ele criou um novo tipo de endereço, o **Bonsai**, feito para resistir a computadores quânticos.
-
-Os nomes da Zcash formam um jardim: **Sapling** é a muda, **Orchard** é o pomar, **Ironwood** é a árvore de madeira dura e **Bonsai** é a árvore no vaso, à vista de todos. Migrar é transplantar: você tira o seu ZEC de um solo antigo e o leva para outro mais preparado para o futuro.
 
 **O essencial:**
 
@@ -17,9 +15,9 @@ Os nomes da Zcash formam um jardim: **Sapling** é a muda, **Orchard** é o poma
 - **Bonsai é público.** Quem quer privacidade deve usar o Ironwood, o pool privado atual.
 - **Atualize a carteira.** Versões sem suporte ao NU8 não conseguem mais enviar. Os fundos continuam seguros.
 
-## Onde está plantado o seu ZEC?
+## Onde está o seu ZEC?
 
-![Seis plantas representam os lugares onde o ZEC pode estar e o que fazer em cada caso](imagens/02-onde-esta-seu-zec.jpg)
+![Seis plantas representam os lugares onde o ZEC pode estar, com a ação recomendada para cada um](imagens/02-onde-esta-seu-zec.jpg)
 
 | Onde está | O que fazer |
 |---|---|
@@ -34,9 +32,9 @@ Os nomes da Zcash formam um jardim: **Sapling** é a muda, **Orchard** é o poma
 
 Cerca de 70,8% de todo o ZEC está em endereços transparentes. Quando você gasta a partir de um deles, a **chave pública** fica gravada na blockchain para sempre. No futuro, um computador quântico potente poderia usá-la para descobrir a chave privada e gastar o que ainda estiver ali.
 
-## Dois solos: Bonsai ou Ironwood?
+## Bonsai ou Ironwood?
 
-![No Bonsai, as moedas ficam penduradas à vista; no Ironwood, ficam guardadas entre as raízes](imagens/03-bonsai-ou-ironwood.jpg)
+![Comparação: o Bonsai fica no vaso, à vista de todos; o Ironwood tem raízes fundas, fora da vista](imagens/03-bonsai-ou-ironwood.jpg)
 
 | | Bonsai | Ironwood |
 |---|---|---|
@@ -47,17 +45,17 @@ Cerca de 70,8% de todo o ZEC está em endereços transparentes. Quando você gas
 
 > **Não envie Sapling ou Orchard para Bonsai.** Você tiraria o saldo de um pool privado e o tornaria público.
 
-## O transplante em cinco passos
+## Como migrar
 
-![Cinco passos: preparar o solo, guardar a semente, escolher o lugar, plantar um broto e levar a árvore](imagens/04-passo-a-passo.jpg)
+![Cinco passos da migração, ilustrados como o transplante de uma árvore](imagens/04-passo-a-passo.jpg)
 
-1. **Prepare o solo.** Atualize a carteira para uma versão compatível com o NU8, sempre pelo site ou pela loja oficial.
-2. **Guarde a semente.** Confira o backup da sua frase de recuperação antes de mover qualquer valor.
-3. **Escolha o lugar:**
+1. **Atualize a carteira** para uma versão compatível com o NU8, sempre pelo site ou pela loja oficial.
+2. **Confira o backup** da sua frase de recuperação antes de mover qualquer valor.
+3. **Escolha o destino:**
    - **Ironwood:** use a opção de migrar ou blindar o saldo. Na ZODL (antiga Zashi), ela se chama "Move to Ironwood" e existe desde a versão 3.9.0.
    - **Bonsai:** gere o endereço na carteira. Ele aparece como um endereço unificado que começa com `tu1`.
-4. **Plante um broto.** Envie um valor pequeno e confira se ele chegou ao saldo certo.
-5. **Leve a árvore.** Mova o restante e confirme que o saldo antigo zerou.
+4. **Envie um valor pequeno** e confira se ele chegou ao saldo certo.
+5. **Mova o restante** e confirme que o saldo antigo zerou.
 
 > **Cuidado com golpes.** Ninguém precisa da sua frase de recuperação para "migrar" o seu ZEC. Quem pedir está tentando roubar você.
 
